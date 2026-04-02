@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-Edge">
+    <meta name="viiewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="css/styledok.css">
+    <title>dokumentasi</title>
+    <link rel="icon" href="photo/IMG-20230417-WA0014-removebg-preview.png">
+</head>
+<body>
+        <section>
+            <div class="back">
+                <a href="gama.html">HOME</a>
+            </div>
+            <div class="swiper-btns">
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+                <!-- Slider main container -->
+                <div class="swiper">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                    <!-- Slides -->
+                <div class="swiper-slide">
+                    <h3><span></span></h3>
+                    <h2><small></small></h2>
+                <div class="slider-video">
+                    <video src="vidio/atip (1).mp4"  type="video/mp4"></video>
+                </div>
+            </div>
+                <div class="swiper-slide">
+                    <h3><span></span></h3>
+                    <h2><small></small></h2>
+                <div class="slider-video">
+                    <video src="vidio/atip (2).mp4"  type="vidio/mp4"></video>
+                </div>
+            </div>
+                <div class="swiper-slide">
+                    <h3><span></span></h3>
+                    <h2><small></small></h2>
+                <div class="slider-video">
+                    <video src="vidio/atip (3).mp4"  type="vidio/mp4"></video>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                    <h3><span></span></h3>
+                    <h2><small></small></h2>
+                <div class="slider-video">
+                    <video src="vidio/fawaaz (1).mp4" height="500px" width="800px"  type="vidio/mp4"></video>
+                </div>
+            </div>
+            
+            
+            
+           
+
+
+                </div>
+        </section>
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    const swiper = new Swiper('.swiper', {
+            loop: false,
+            slidesPerView: 'auto',
+            spaceBetween: 120,
+            centeredSlides: true,
+            // Navigation arrows
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            on: {
+    init: function () {
+        const videos = document.querySelectorAll('video');
+        const activeIndex = this.realIndex;
+        const activeSlide = document.getElementsByClassName('swiper-slide')[activeIndex];
+        const activeVideo = activeSlide.getElementsByTagName('video')[0];
+        activeVideo.loop = true;
+        /*activeVideo.muted = true;*/
+        Array.prototype.forEach.call(videos, function(video){
+            video.pause();
+            video.currentTime = 0;
+        })
+        activeVideo.play();
+        },
+        slideChange: function () {
+        const videos = document.querySelectorAll('video');
+        const activeIndex = this.realIndex;
+        const activeSlide = document.getElementsByClassName('swiper-slide')[activeIndex];
+        const activeVideo = activeSlide.getElementsByTagName('video')[0];
+        activeVideo.loop = true;
+        /*activeVideo.muted = true;*/
+        Array.prototype.forEach.call(videos, function(video){
+            video.pause();
+            video.currentTime = 0;
+        })
+        activeVideo.play();
+        },
+    },
+  
+});
+</script>

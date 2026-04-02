@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+
+section{
+    padding: 40px;
+    height: 100vh;
+    background-image: linear-gradient(0deg, #000000, #ffffff);
+    display:block;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.slider-video{
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    line-height: 0;
+    box-shadow:#282728;
+    width:100%;
+    height: 400px;
+    left: 0%;
+    border-radius: 24px;
+}
+
+.swiper-slide{
+    max-width: 800px;
+    width: 100%;
+    transition: widht 700ms ease;
+}
+
+.swiper-slide video{
+    width: 100%;
+    top: 50%;
+}
+
+.swiper-btns{
+    max-width: 150px;
+    width: 70%;
+    height: 70px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 80%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    line-height: 0;
+}
+
+[class*="swiper-button"]{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: inline-flex;
+    background-color: #000000;
+    color: aliceblue;
+    margin-top: 0;
+    top: 0;
+}
+
+h3{
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    left: 44%;
+    bottom: 30px;
+    z-index: 11;
+    top: 50px;
+}
+
+h2{
+    position: absolute;
+    display: inline-block;
+    left: 46%;
+    z-index: 11;
+    overflow: hidden;
+    top: 20%;
+    max-width: 47%;
+}
+h2 small{
+    font-size: 13px;
+    text-transform: uppercase;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 2px;
+    letter-spacing: 0.8px;
+    transform: rotateZ(15deg) translate(0, 100%);
+    transform-origin: top left;
+    transition: transform 800ms;
+    align-items: center;
+}
+
+h3 span{
+    display: block;
+    font-size: 40px;
+    line-height: 1;
+    font-weight: 900;
+    text-transform:uppercase;
+    color: hsl(0, 0%, 0%);
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 2px;
+    letter-spacing: 3px;
+    transform: rotateZ(10deg) translate(0, 100%);
+    transform-origin: top left;
+    transition: transform 600ms linear;
+}
+
+.swiper-slide-active h3 span{
+    transform: rotateZ(0) translate(0);
+}
+
+.swiper-slide-active small{
+    transform: rotateZ(0) translate(0);
+}
+.back{
+    background-color: rgb(231, 231, 231);
+    width: 10%;
+    margin: 0 auto 20px auto;
+    height: 46px;
+    align-items: center;
+    border-radius: 6px;
+    box-shadow: 3px 3px 5px lightgray;
+    font-size: 20px;
+    position: relative;
+}
+.back a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    
+}
